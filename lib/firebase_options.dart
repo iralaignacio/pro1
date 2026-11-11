@@ -41,49 +41,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyC4-PB1pFpyG4QvfXi6jivAF62t1SMew8A',
-    appId: '1:42869676166:web:20bdf43852999193cd1907',
-    messagingSenderId: '42869676166',
-    projectId: 'prueba-76f72',
-    authDomain: 'prueba-76f72.firebaseapp.com',
-    storageBucket: 'prueba-76f72.firebasestorage.app',
-    measurementId: 'G-KH87FVYXMB',
+    apiKey: 'AIzaSyBi_E8bMHtGuzRf0IoXluYq_XYK7E5HULQ',
+    appId: '1:684435334434:web:4d4ffbb67de9269481317b',
+    messagingSenderId: '684435334434',
+    projectId: 'maphion',
+    authDomain: 'maphion.firebaseapp.com',
+    storageBucket: 'maphion.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB7BC4yM-T1xS1v0gh_vBf451fCyDxg7BU',
-    appId: '1:42869676166:android:9e8749339a6dec38cd1907',
-    messagingSenderId: '42869676166',
-    projectId: 'prueba-76f72',
-    storageBucket: 'prueba-76f72.firebasestorage.app',
+    apiKey: 'AIzaSyCLskYCnbm17lMkgAxevvKzDwS_YhpDsfg',
+    appId: '1:684435334434:android:cd3dc542d252575c81317b',
+    messagingSenderId: '684435334434',
+    projectId: 'maphion',
+    storageBucket: 'maphion.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB8zBtVRIUObfXuGAZdgm9zr7LcRJlvrWg',
-    appId: '1:42869676166:ios:6db81dcd0bce03c8cd1907',
-    messagingSenderId: '42869676166',
-    projectId: 'prueba-76f72',
-    storageBucket: 'prueba-76f72.firebasestorage.app',
+    apiKey: 'AIzaSyCqmloV5BhUbWvkIL-_nm3CGV2M_E5vyZc',
+    appId: '1:684435334434:ios:a2448e8ff1e3444d81317b',
+    messagingSenderId: '684435334434',
+    projectId: 'maphion',
+    storageBucket: 'maphion.firebasestorage.app',
+    iosClientId: '684435334434-s5mt3nc3rh7bnm30a2b3sfb99ogfjflq.apps.googleusercontent.com',
     iosBundleId: 'com.example.pro1',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyB8zBtVRIUObfXuGAZdgm9zr7LcRJlvrWg',
-    appId: '1:42869676166:ios:6db81dcd0bce03c8cd1907',
-    messagingSenderId: '42869676166',
-    projectId: 'prueba-76f72',
-    storageBucket: 'prueba-76f72.firebasestorage.app',
+    apiKey: 'AIzaSyCqmloV5BhUbWvkIL-_nm3CGV2M_E5vyZc',
+    appId: '1:684435334434:ios:a2448e8ff1e3444d81317b',
+    messagingSenderId: '684435334434',
+    projectId: 'maphion',
+    storageBucket: 'maphion.firebasestorage.app',
+    iosClientId: '684435334434-s5mt3nc3rh7bnm30a2b3sfb99ogfjflq.apps.googleusercontent.com',
     iosBundleId: 'com.example.pro1',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyC4-PB1pFpyG4QvfXi6jivAF62t1SMew8A',
-    appId: '1:42869676166:web:8a6532877eb8c800cd1907',
-    messagingSenderId: '42869676166',
-    projectId: 'prueba-76f72',
-    authDomain: 'prueba-76f72.firebaseapp.com',
-    storageBucket: 'prueba-76f72.firebasestorage.app',
-    measurementId: 'G-FT9FZ53PEP',
+    apiKey: 'AIzaSyBi_E8bMHtGuzRf0IoXluYq_XYK7E5HULQ',
+    appId: '1:684435334434:web:fa36d473c3ad6e0e81317b',
+    messagingSenderId: '684435334434',
+    projectId: 'maphion',
+    authDomain: 'maphion.firebaseapp.com',
+    storageBucket: 'maphion.firebasestorage.app',
   );
-
 }

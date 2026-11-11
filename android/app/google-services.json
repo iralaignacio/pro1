@@ -1,26 +1,43 @@
 {
   "project_info": {
-    "project_number": "42869676166",
-    "project_id": "prueba-76f72",
-    "storage_bucket": "prueba-76f72.firebasestorage.app"
+    "project_number": "684435334434",
+    "project_id": "maphion",
+    "storage_bucket": "maphion.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:42869676166:android:9e8749339a6dec38cd1907",
+        "mobilesdk_app_id": "1:684435334434:android:cd3dc542d252575c81317b",
         "android_client_info": {
           "package_name": "com.example.pro1"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "684435334434-2mbf2k621m1mkt9l22auda4f28vs3p8d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyB7BC4yM-T1xS1v0gh_vBf451fCyDxg7BU"
+          "current_key": "AIzaSyCLskYCnbm17lMkgAxevvKzDwS_YhpDsfg"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "684435334434-2mbf2k621m1mkt9l22auda4f28vs3p8d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "684435334434-s5mt3nc3rh7bnm30a2b3sfb99ogfjflq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.pro1"
+              }
+            }
+          ]
         }
       }
     }
